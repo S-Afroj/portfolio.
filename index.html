@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <a href="#" class="logo">Portfolio</a>
+      <nav class="navbar">
+        <a href="#home" style="--i: 1" class="active">Home</a>
+        <a href="#about" style="--i: 2">About</a>
+        <a href="#education" style="--i: 3">Education</a>
+        <a href="#skills" style="--i: 4">Skills</a>
+        <a href="#projects" style="--i: 5">Projects</a>
+        <a href="#contact" style="--i: 6">Contact</a>
+      </nav>
+    </header>
+    <!----- Home Section -->
+    <section class="home">
+      <div class="home-content">
+        <h2 id="greeting"></h2>
+        <h3>Hello, It's Me</h3>
+        <h1>Shaik Afroj</h1>
+        <h3>And I'm a<span class="text"> Java Full Stack Developer</span></h3>
+        <p>
+          I am a passionate Java Full Stack Developer and Electronics and
+          Communication Engineer. An Software Developer /Frontend Developer
+          skilled in Java, Python, HTML, CSS, and JavaScript,Flask with hands-on
+          project and internship experience in web application development,
+          version control (Git/GitHub). Passionate about building scalable web
+          applications and contributing to innovative frontend/backend
+          solutions. <br />Let's create something great together!
+        </p>
+        <div class="home-sci">
+          <a href="#" style="--i: 6"><i class="fa-brands fa-whatsapp"></i></a>
+          <a
+            href="www.linkedin.com/in/shaikafroj"
+            style="--i: 7"
+            aria-label="LinkedIn Profile"
+          >
+            <i class="devicon-linkedin-plain colored"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+    <!------- About Section--->
+    <section class="about" id="about">
+      <div class="about-text">
+        <h2>About<span> Me</span></h2>
+        <h4>Java Full Stack Developer</h4>
+        <p>
+          Final-year B.Tech ECE student with strong interest in Java Full Stack
+          Development. Skilled in Python, Java, Flask, Django, SQL, and building
+          real-world web applications. Passionate about backend development,
+          problem-solving, and learning new technologies.
+        </p>
+        <div class="resume-buttons">
+          <a href="ShaikAfroj.resume (1).pdf" target="_blank" class="btn"
+            >View Resume</a
+          >
+          <a href="ShaikAfroj.resume (1).pdf" download class="btn"
+            >Download Resume</a
+          >
+        </div>
+      </div>
+    </section>
+    <!------- Education Section --->
+    <section class="education" id="education">
+      <h2>My <span>Education</span></h2>
+      <div class="education-section">
+        <!----ssc-->
+        <div class="ssc">
+          <h3>
+            <i class="fa-solid fa-graduation-cap"></i>Secondary School
+            Certificate (SSC)
+          </h3>
+          <p><strong>School:</strong> Shirdi Sai High School</p>
+          <p><strong>Year of Completion:</strong> 2020</p>
+          <p><strong>CGPA:</strong> 10CGPA</p>
+        </div>
+        <!-----inter-->
+        <div class="inter">
+          <h3><i class="fa-solid fa-graduation-cap"></i>Intermediate (MPC)</h3>
+          <p><strong>College:</strong> Sri Vasavi Junor college</p>
+          <p><strong>Year of Completion:</strong> 2022</p>
+          <p><strong>Percentage:</strong> 91.3%</p>
+        </div>
+        <!----b.tech-->
+        <div class="b-tech">
+          <h3>
+            <i class="fa-solid fa-graduation-cap"></i>Bachelor of Technology
+            (ECE)
+          </h3>
+          <p><strong>College:</strong> Ashoka Womens Engineering College</p>
+          <p><strong>Year of Completion:</strong> 2026</p>
+          <p><strong>CGPA:</strong> 8.3CGPA</p>
+        </div>
+      </div>
+    </section>
+    <!------- Skills Section --->
+    <section class="skills-tech" id="skills">
+      <h2>My <span>Skills</span></h2>
+      <div class="skills-section">
+        <!------frontend ------>
+        <div class="frontend">
+          <h3><i class="fa-solid fa-laptop-code">Frontend Development</i></h3>
+          <ul class="tech-skills">
+            <li><i class="devicon-html5-plain colored"></i>HTML5</li>
+            <li><i class="devicon-css3-plain colored"></i>CSS3</li>
+            <li><i class="devicon-javascript-plain colored"></i>JavaScript</li>
+          </ul>
+        </div>
+        <!----- programming languages ----->
+        <div class="programming-languages">
+          <h3><i class="fa-solid fa-code">Programming Languages</i></h3>
+          <ul class="tech-skills">
+            <li><i class="devicon-python-plain colored"></i>Python</li>
+            <li><i class="devicon-java-plain colored"></i>Java</li>
+          </ul>
+        </div>
+        <!---- Tools -->
+        <div class="tools">
+          <h3><i class="fa-solid fa-toolbox">Tools & Technologies</i></h3>
+          <ul class="tech-skills">
+            <li><i class="devicon-vscode-plain colored"></i>VS Code</li>
+            <li><i class="devicon-github-plain colored"></i>GitHub</li>
+            <li><i class="devicon-github-plain colored"></i>Git</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!------- Projects Section ---->
+    <section class="projects" id="projects">
+      <h2>My <span>Projects</span></h2>
+      <div class="project-section">
+        <div class="portfolio">
+          <h3>
+            <i class="fa-solid fa-id-card"></i>where is my train-Real time train
+            tracking system
+          </h3>
+          <p>
+            Developed a real-time train tracking system using Flask that allows
+            users to check the live location and schedule of trains to book the
+            tickets.  Enabled secure login and role-based access for passengers
+            and administrators to view train timings, delays, and route
+            information.
+          </p>
+          <p>
+            <strong>Tech: </strong><i class="devicon-html5-plain colored"></i
+            ><i class="devicon-css3-plain colored"></i>
+            <i class="devicon-javascript-plain colored"></i>
+          </p>
+          <div class="project-links">
+            <a
+              href="https://s-afroj.github.io/Train/"
+              target="_blank"
+              class="btn"
+              >View</a
+            >
+            <a href="https://github.com/S-Afroj/Train.git" class="btn">Visit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!------- Contact Section ---->
+    <section class="contact" id="contact">
+      <h2>Contact <span>Me</span></h2>
+      <div class="contact-section">
+        <div class="email">
+          <i class="fa-solid fa-envelope"></i>
+          <p>Email</p>
+          <a href="mailto:afreenafren25@gmail.com">afreenafren25@gmail.com</a>
+        </div>
+        <div class="phone">
+          <i class="fa-solid fa-phone"></i>
+          <p>Phone</p>
+          <a href="tel:+918328694573">+91 8328694573</a>
+        </div>
+        <div class="location">
+          <i class="fa-solid fa-location-dot"></i>
+          <p>Location</p>
+          <span>Bathalapalli, Ananthapur, Andhra Pradesh, India</span>
+        </div>
+        <div class="linkedin">
+          <i class="fa-solid fa-linkedin"></i>
+          <a href="www.linkedin.com/in/shaikafroj">Connect with me</a>
+        </div>
+      </div>
+    </section>
+    <script src="index.js"></script>
+  </body>
+</html>
